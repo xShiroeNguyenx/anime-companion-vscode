@@ -7,6 +7,8 @@
 
 > VS Code のパネルに住む、かわいい Live2D の相棒。コーディング中の出来事に反応します — エラー、保存、コミット、ビルド、デバッグ、ポモドーロ… **そして今や、あなたとチャットができます**。GitHub Copilot か、お好きな API キー（Anthropic / OpenAI / Gemini / xAI / DeepSeek / OpenRouter / Ollama）で使えます。
 
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors)](https://github.com/sponsors/xShiroeNguyenx)
+
 > ⚠️ **実験版 — v0.5.x.** これは early-access ビルドです。v1.0 に到達するまで、マイナーバージョン間で API、設定、振る舞いが変わることがあります。バグや感想は [GitHub Issues](https://github.com/xShiroeNguyenx/anime-companion-vscode/issues) で歓迎します。
 
 **現在のバージョン:** v0.6.4
